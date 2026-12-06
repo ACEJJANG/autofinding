@@ -1,20 +1,365 @@
 {
-    "updated_at": "2026-12-05 18:36:11",
+    "updated_at": "2026-12-06 00:44:25",
     "facilities": [
         {
             "facility_name": "강릉 솔향하늘길",
-            "status": "error",
-            "schedules": []
+            "status": "success",
+            "schedules": [
+                {
+                    "date": "2026-12-06",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-07",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-08",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                }
+            ]
         },
         {
             "facility_name": "속초시승화원",
-            "status": "error",
-            "schedules": []
+            "status": "success",
+            "schedules": [
+                {
+                    "date": "2026-12-06",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-07",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-08",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                }
+            ]
         },
         {
             "facility_name": "동해삼척공동화장장",
-            "status": "error",
-            "schedules": []
+            "status": "success",
+            "schedules": [
+                {
+                    "date": "2026-12-06",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-07",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "date": "2026-12-08",
+                    "shifts": [
+                        {
+                            "turn": "01회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(4)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "02회차",
+                            "in_jurisdiction": {
+                                "status": "예약가능",
+                                "text": "예약가능(2)"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        },
+                        {
+                            "turn": "03회차",
+                            "in_jurisdiction": {
+                                "status": "예약완료",
+                                "text": "예약완료"
+                            },
+                            "out_jurisdiction": {
+                                "status": "예약불가",
+                                "text": "예약불가"
+                            }
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
